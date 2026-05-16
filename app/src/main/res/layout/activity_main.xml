@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_base">
+
+    <!-- 헤더 -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/bg_header"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp"
+        android:paddingTop="40dp">
+
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▶ DAILY QUEST"
+            android:textColor="@color/accent_gold"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="16sp"
+            android:shadowColor="#8a5000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="0.1"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvLevel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="LV.3 견습 용사"
+                android:textColor="#a0e0ff"
+                android:fontFamily="@font/galmuri11_bold"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/tvReroll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REROLL: 1/1"
+                android:textColor="@color/accent_gold"
+                android:fontFamily="@font/pressstart2p_regular"
+                android:textSize="10sp"/>
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressXP"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="400"
+            android:progress="260"
+            android:progressTint="@color/accent_purple"
+            android:progressBackgroundTint="@color/bg_base"/>
+
+        <TextView
+            android:id="@+id/tvXP"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="260/400"
+            android:textColor="@color/accent_purple"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="8sp"
+            android:gravity="end"/>
+
+    </LinearLayout>
+
+    <!-- SIDE QUESTS 섹션 헤더 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="■ SIDE QUESTS"
+        android:textColor="@color/accent_gold"
+        android:fontFamily="@font/pressstart2p_regular"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:padding="12dp"/>
+
+    <!-- 퀘스트 목록 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/questList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"/>
+
+    </ScrollView>
+
+    <!-- 하단 네비게이션 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@color/bg_header">
+
+        <TextView
+            android:id="@+id/navQuest"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="QUEST"
+            android:textColor="@color/accent_gold"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/navStatus"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="STATUS"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/navCustom"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="CUSTOM"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+</LinearLayout>

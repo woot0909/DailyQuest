@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_base">
+
+    <!-- 헤더 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/bg_header"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▶ QUEST INFO"
+            android:textColor="@color/accent_gold"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+    <!-- 구분선 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/accent_purple"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- 엠블럼 박스 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/card_normal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/tvQuestIcon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚔"
+                    android:textSize="36sp"
+                    android:textColor="@color/text_main"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvQuestName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="퀘스트 이름"
+                    android:textColor="@color/accent_gold"
+                    android:fontFamily="@font/galmuri11_bold"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvDifficulty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DIFFICULTY: NORMAL"
+                    android:textColor="#a060ff"
+                    android:fontFamily="@font/pressstart2p_regular"
+                    android:textSize="8sp"/>
+
+            </LinearLayout>
+
+            <!-- 보상 박스 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/card_normal"
+                    android:layout_marginEnd="8dp">
+
+                    <TextView
+                        android:id="@+id/tvXPReward"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="+40"
+                        android:textColor="@color/accent_gold"
+                        android:fontFamily="@font/pressstart2p_regular"
+                        android:textSize="14sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EXP"
+                        android:textColor="@color/accent_purple"
+                        android:fontFamily="@font/pressstart2p_regular"
+                        android:textSize="7sp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/card_normal">
+
+                    <TextView
+                        android:id="@+id/tvQuestType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="생활"
+                        android:textColor="#a0e0ff"
+                        android:fontFamily="@font/galmuri11_bold"
+                        android:textSize="14sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TYPE"
+                        android:textColor="@color/accent_purple"
+                        android:fontFamily="@font/pressstart2p_regular"
+                        android:textSize="7sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- 설명 박스 -->
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="퀘스트를 완료하고 경험치를 획득하세요!"
+                android:textColor="@color/text_muted"
+                android:fontFamily="@font/galmuri11_bold"
+                android:textSize="13sp"
+                android:padding="16dp"
+                android:background="@drawable/card_normal"
+                android:lineSpacingMultiplier="1.8"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- QUEST CLEAR 버튼 -->
+            <TextView
+                android:id="@+id/btnQuestClear"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="▶ QUEST CLEAR!"
+                android:textColor="@color/accent_gold"
+                android:fontFamily="@font/pressstart2p_regular"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:background="@drawable/btn_primary"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- 하단 네비게이션 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@color/bg_header">
+
+        <TextView
+            android:id="@+id/navQuest"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="QUEST"
+            android:textColor="@color/accent_gold"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/navStatus"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="STATUS"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/navCustom"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="CUSTOM"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:textSize="10sp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+</LinearLayout>
